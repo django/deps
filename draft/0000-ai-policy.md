@@ -186,6 +186,8 @@ The Rust project has an [LLM Usage Policy](https://forge.rust-lang.org/policies/
 
 The Elixir project has a more open policy on [Using AI and coding agents](https://github.com/elixir-lang/elixir/blob/main/CONTRIBUTING.md#using-ai-and-coding-agents). It disallows the use of AI to generate comments and present analysis. However, it does expect an `Assisted-by: AGENT_NAME:MODEL_VERSION` in all contributions touched by AI. There is no guidance regarding handling contributions that violate the policy.
 
+A policy banning the use of AI tools to contribute on ethical grounds is not a viable option for Django. Such a ban would mean we would not accept AI-driven security reports, which would put the ecosystem at risk. Security researchers as well as malicious actors would continue to use these tools to discover vulnerabilities. Allowing exceptions such as security reports leads to a partial ban, which is both difficult to enforce and difficult to agree on where the boundary exists. This policy places that boundary on unhelpful contributions, making the question primarily one of utility rather than how the contribution was generated.
+
 ## Backwards Compatibility
 
 This would repurpose the `Easy Pickings` flag in Trac to be a non-AI coding path and would require updates to the documentation to reflect that. People who are assigned to these tickets will be notified of the policy change. The new policy will be enforced immediately on any open pull requests. If the open pull request uses AI tools, the assigned contributors will be welcome to either participate without the use of AI tools or unassign themselves from the ticket.

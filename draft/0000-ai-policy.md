@@ -48,7 +48,7 @@ We welcome contributions made with or without AI tools. Whatever tools you use, 
 
 #### Easy Pickings tickets
 
-Tickets marked "Easy Pickings" are reserved for people learning the codebase hands-on. Please don't use AI tools to write the code or tests for them. AI-assisted pull requests for these tickets will be closed.
+Tickets marked "Easy Pickings" are reserved for people learning the codebase hands-on. Do not use AI tools to write the code or tests for them. AI-assisted pull requests for these tickets will be closed.
 
 #### Acceptable uses of AI tools
 

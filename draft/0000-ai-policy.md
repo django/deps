@@ -114,7 +114,6 @@ Django has had discussions in multiple locations. When researching past decision
 
 The use of generative AI in software development has increased recently, to the extent that a significant number of contributors, though certainly not all, are using it to contribute to Django and the broader ecosystem. This has led the community to make several changes:
 
-- Restricting who can triage tickets
 - Limiting the number of pull requests a contributor can have open
 - Automatically closing pull requests if they fail to meet standards
 

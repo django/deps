@@ -65,7 +65,7 @@ Tickets marked "Easy Pickings" are reserved for people learning the codebase han
 - Opening many tickets, security reports, or pull requests in quick succession. If you find several related problems, start a discussion on the Forum, or contact the [Security team](https://docs.djangoproject.com/en/dev/internals/security/#respecting-maintainer-time) if they're security related.
 - Posting walls of text in tickets, pull request descriptions, or comments.
 - Submitting tickets, security reports, or pull requests you don't understand yourself.
-- Using AI review bots that post comments or reviews on GitHub.
+- Using AI review bots that post comments or reviews.
 - Adding `Co-Authored-By` trailers for AI tools, disclosure occurs in the pull request body
 
 #### What happens when the policy isn't followed

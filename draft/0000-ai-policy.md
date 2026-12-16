@@ -143,7 +143,7 @@ This specifically adds an `AGENTS.md` file to direct AI tools to our policy. AI 
 
 | Rule | Justification                                                                                                                                                                    |
 |---|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Review the work done by AI tools in detail | The author is always responsible for their contribution. Unreviewed AI output moves the work of understanding a change onto reviewers.                                           |
+| Review the work done by AI tools in detail | The author is always responsible for their contribution. Submitting unreviewed AI output means reviewers have no room for error, since they can't depend on a knowledgeable party pushing back. |
 | Be able to explain your proposed changes in your own words | It shows the contributor understands the change and has put their own thought into it, so reviewers can discuss it with a person. This grows Django's collective knowledge base. |
 | If you used AI tools, say how in the pull request description | Reviewers can see how a contribution was produced and review it accordingly.                                                                                                     |
 
